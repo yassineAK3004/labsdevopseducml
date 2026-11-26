@@ -27,7 +27,7 @@ Sortie attendue :
 
 ```sh
 git log --graph --oneline --all
-git show --no-patch --pretty=%P HEAD~1
+git log --merges --format="%h %p %s"
 git log --oneline fr-main -- Test.java
 git log --oneline sandwich
 git status
